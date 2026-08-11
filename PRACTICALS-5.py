@@ -1,0 +1,32 @@
+#5. Write a program to create and manipulate lists using indexing slicing and list comprehensions. 
+listof=[10,20,30,40,50]
+list2=[70,80,90]
+print("length : ",len(listof))
+print("concatenation : ",listof+[60,70,80])
+print("repetition",listof*4)
+print("membership:",40 in listof)
+print("itration :",[x for x in (listof)])
+print("min : ",min(listof))
+print("max : ",max(listof))
+blank=list()
+print("emptylist : ",blank)
+listof.append(60)
+print("append : ",listof)
+print("count of 10 : ",listof.count(10))
+listof.extend(list2)
+print("Extended List : ",listof)
+print("listindex : ",listof.index(30))
+listof.insert(9,10)
+print("inserted value at 10th index :",listof)
+print("poped value : ",listof.pop())
+listof.remove(10)
+print("Removed element 40: ",listof)
+listof.reverse()
+print("reverse list : ",listof)
+listof.sort()
+print("sortedlist : ",listof)
+print(listof[4])
+print(listof[1:])
+print(listof[-4])
+
+
