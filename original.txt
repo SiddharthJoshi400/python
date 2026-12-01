@@ -1,0 +1,6 @@
+ this is the text file for python code where we perform task on this file
+            data:
+            1111111111,
+            2222222222,
+            3333333333,
+            9999999999
